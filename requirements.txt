@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+langgraph
+qdrant-client
+sentence-transformers
+openai
